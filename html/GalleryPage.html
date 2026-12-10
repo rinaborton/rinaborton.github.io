@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="utf-8">
+	<meta name="author" content="Rinnen Borton">
+	<meta name="discription" content="Welcome to my art portfolio, dicover my art work form college"> 
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title> Art By Rinnen: Digital Portfolio </title>
+	
+	<link href="../css/mystyle.css" rel="stylesheet">
+	<script src="../JavaScript/gallery.js" defer></script>
+	
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+	<div class="mynav">
+		<a href="../index.html" class="home-logo">
+			<img src="../images/Logo.jpeg" alt="home">
+		</a>
+		
+		<ul>
+			<li> <a href="../index.html"> <b> HOME </b> </a> </li>
+			<li>|</li>
+			<li> <a href="../HTML/GalleryPage.html"> <b> GALLERY </b> </a> </li> 
+			<li>|</li>
+			<li> <a href="../HTML/AboutMe.html"> <b> ABOUT ME </b> </a> </li>
+			<li>|</li>
+			<li> <a href="../HTML/Contact.html"> <b> CONTACT </b> </a> </li>
+		</ul> 
+	</div>
+	
+	<h1>Gallery</h1>
+	
+	<h3> Digital Design </h3>
+	
+	<div class="project-row">
+			<figure class="card2">
+			
+				<button class="photo-button" id="artwork1"
+        		onclick="revealText('artwork1', 'info1')">
+        		
+					<img src="../images/BandWTilDeathDoUsPart.JPG" width="400" height="500" alt="Til' Death DO Us Part: Black and White">
+					
+					<span>View Information</span>
+					
+				</button>
+				<div class="art-info" id="info1" hidden>
+
+        			<p>Til' Death Do Us Part</p>
+
+       				<p>Media: Digital Collage</p>
+
+        			<p>Date: 10/12/26</p>
+
+   		 		</div>
+   			</figure>
+   			
+   			<figure class="card2">
+   				<button class="photo-button" id="artwork2" onclick="revealText('artwork2', 'info2')">
+   				
+					<img src="../images/ColorHarmoney_TilDeathDoUsPart.JPG" width="400"
+					height="500" alt="Til' Death DO Us Part: Color">
+					
+   					<span>View Information</span>
+        		</button>
+        		<div class="art-info" id="info2" hidden>
+           			<p>Til' Death Do Us Part (Color)</p>
+           	 		<p>Media: Digital Collage</p>
+            		<p>Date: 10/12/26</p>
+        		</div>
+    		</figure>
+		
+    		<figure class="card2">
+        		<button class="photo-button" id="artwork3" onclick="revealText('artwork3', 'info3')">
+            	
+            	<img src="../images/BandW_TheUnseen.JPG" width="400" height="500" alt="The Unseen: Black and White">
+            	
+            	<span>View Information</span>
+        	</button>
+        	
+        	<div class="art-info" id="info3" hidden>
+            	<p>The Unseen</p>
+            	<p>Media: Digital Illustration</p>
+            	<p>Date: 10/30/26</p>
+        	</div>
+    	</figure>
+
+    	<figure class="card2">
+        	<button class="photo-button" id="artwork4" onclick="revealText('artwork4', 'info4')">
+            
+            	<img src="../images/Color_TheUnseen.JPG" width="400" height="500" alt="The Unseen: Color">
+            
+            	<span>View Information</span>
+        
+        	</button>
+        
+        	<div class="art-info" id="info4" hidden>
+            	<p>The Unseen (Color)</p>
+            	<p>Media: Digital Illustration</p>
+            	<p>Date: 10/30/26</p>
+       		</div>
+   		</figure>
+	
+	<figure class="card2">
+    	<button class="photo-button" id="artwork5" onclick="revealText('artwork5', 'info5')">
+        	
+        	<img src="../images/SnowsiationLogo.jpg" width="400" height="500" alt="Western Snowciation Logo">
+        	
+        	<span>View Information</span>
+        	
+   		</button>
+
+    	<div class="art-info" id="info5" hidden>
+        	<p>Western Snowciation Logo</p>
+        	<p>Media: Digital Design</p>
+        	<p>Date: 8/31/26</p>
+    	</div>
+	</figure>
+</div>
+   		
+		
+		
+	<hr>
+	<h3> 2D & Mixed Media </h3>
+		
+		<div class="project-row">
+   			<figure class="card2">
+				<button class="photo-button" id="artwork6" onclick="revealText('artwork6', 'info6')">
+				
+					<img src="../images/cyanotype.jpg" width="400" height="500" alt="Found Beauty">
+					
+					<span>View Information</span>
+        		</button>
+        		
+        		<div class="art-info" id="info6" hidden> 
+        			<p> Found Beauty </p>
+        			<p> Media: Collage </p>
+        			<p> Date: 9/29/26 </p>
+        		</div>  			
+        	</figure>
+   			
+   			<figure class="card2">
+				<button class="photo-button" id="artwork7" onclick="revealText('artwork7', 'info7')">
+					<img src="../images/TexturedBlock.JPG" width="500" height="500" alt="Textured Pattern">
+					
+					<span>View Information</span>
+        		</button>
+        		
+        		<div class="art-info" id="info7" hidden> 
+   					<p> Textured Block </p>
+        			<p> Media: Collage </p>
+        			<p> Date: 11/2/26 </p>
+        		</div>  			
+        	</figure>
+   		
+   			<figure class="card2">
+   				<button class="photo-button" id="artwork8" onclick="revealText('artwork8', 'info8')">
+					<img src="../images/Dripping_Letters.JPG" width="400" height="500" alt="Dripping Letters">
+   					
+   					<span>View Information</span>
+        		</button>
+        		
+        		<div class="art-info" id="info8" hidden> 
+   					<p> Dripping Letters </p>
+        			<p> Media: Figure Ground Transormation </p>
+        			<p> Date: 10/13/26 </p>
+        		</div>  			
+        	</figure>
+   		
+   		<figure class="card2">   			
+   			<button class="photo-button" id="artwork9" onclick="revealText('artwork9', 'info9')">
+				<img src="../images/wheeping_angle.jpg" width="400"
+				height="500" alt="Wheeping Angle">
+				
+				<span>View Information</span>
+        	</button>
+        		
+        	<div class="art-info" id="info9" hidden> 
+   				<p> Wheeping Angel </p>
+        		<p> Media: Pencil </p>
+        		<p> Date: 9/28/26 </p>
+        	</div>  			
+        </figure>
+   		   		
+   		
+   		<figure class="card2">
+   			<button class="photo-button" id="artwork10" onclick="revealText('artwork10', 'info10')">
+				<img src="../images/Sisters.JPG" width="400" height="500" alt="Sisters">
+				
+				<span>View Information</span>
+        	</button>
+        		
+        	<div class="art-info" id="info10" hidden> 
+   				<p> Sisters </p>
+        		<p> Media: Collage </p>
+        		<p> Date: 9/17/26 </p>
+        	</div>  			
+        </figure>
+   		
+   		
+   		<figure class="card2">
+   			<button class="photo-button" id="artwork11" onclick="revealText('artwork11', 'info11')">
+				<img src="../images/Runner.JPG" width="400" height="500" alt="Runner">
+   				<span>View Information</span>
+        	</button>
+        		
+        	<div class="art-info" id="info11" hidden> 
+   				<p> Runner </p>
+        		<p> Media: Collage </p>
+        		<p> Date: 9/17/26 </p>
+        	</div>  			
+        </figure>
+       </div>
+
+
+</body>
+</html>
